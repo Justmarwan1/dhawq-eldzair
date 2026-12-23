@@ -4,7 +4,7 @@
 
 موقع ثابت بالكامل (HTML + CSS + JavaScript) بلا أي إطار عمل أو خطوة بناء. يكفي فتح `index.html` في المتصفح أو تقديمه من أي خادم ملفات ثابت.
 
-**🌐 النسخة المنشورة:** <https://justmarwan1.github.io/dhawq-eldzair/> — المستودع: <https://github.com/Justmarwan1/dhawq-eldzair>
+**🌐 الموقع المنشور (Vercel):** <https://dhawq-eldzair.vercel.app/> — نسخة احتياطية على GitHub Pages: <https://justmarwan1.github.io/dhawq-eldzair/> — المستودع: <https://github.com/Justmarwan1/dhawq-eldzair>
 
 ---
 

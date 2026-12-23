@@ -687,6 +687,22 @@
     const id = params.get('id');
     const r = id ? byId(id) : null;
 
+    // العنوان القانوني (Canonical) لكل وصفة على حدة
+    const canonicalEl = document.querySelector('link[rel="canonical"]');
+    const ogUrlEl = document.querySelector('meta[property="og:url"]');
+    if (r) {
+      const canonicalUrl = 'https://dhawq-eldzair.vercel.app/recipe.html?id=' + encodeURIComponent(r.id);
+      if (canonicalEl) canonicalEl.setAttribute('href', canonicalUrl);
+      if (ogUrlEl) ogUrlEl.setAttribute('content', canonicalUrl);
+    } else {
+      if (canonicalEl) canonicalEl.remove();
+      if (ogUrlEl) ogUrlEl.remove();
+      const noindex = document.createElement('meta');
+      noindex.name = 'robots';
+      noindex.content = 'noindex';
+      document.head.appendChild(noindex);
+    }
+
     if (!r) {
       document.title = 'الوصفة غير موجودة — ذوق الدزاير';
       view.innerHTML =
