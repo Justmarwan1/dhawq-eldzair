@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تواصل معنا — ذوق الدزاير</title>
+  <meta name="description" content="راسلي فريق ذوق الدزاير: سؤال، ملاحظة، أو اقتراح وصفة عائلية. شاركينا طبقك واستفيدي من أسئلة شائعة حول المطبخ الجزائري.">
+  <meta name="theme-color" content="#0e3528">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_DZ">
+  <meta property="og:title" content="تواصل معنا — ذوق الدزاير">
+  <meta property="og:description" content="راسلي فريق ذوق الدزاير: سؤال، ملاحظة، أو اقتراح وصفة عائلية. شاركينا طبقك واستفيدي من أسئلة شائعة حول المطبخ الجزائري.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e3528'/%3E%3Cpath d='M32 12 52 32 32 52 12 32Z' fill='none' stroke='%23e8ab3d' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23e8ab3d'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/aref-ruqaa-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/tajawal-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ذوق الدزاير — الصفحة الرئيسية">
+          <span class="brand__mark" data-brand-mark></span>
+          <span class="brand__text"><span class="brand__name">ذوق الدزاير</span><span class="brand__tag">DHAWQ ED-DZAIR · المطبخ الجزائري</span></span>
+        </a>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="recipes.html">الوصفات</a></li>
+          <li><a href="regions.html">ولايات ونكهات</a></li>
+          <li><a href="pantry.html">خزانة المطبخ</a></li>
+          <li><a href="culture.html">حكاية المطبخ</a></li>
+          <li><a href="contact.html" aria-current="page">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="البحث في الوصفات" title="ابحث عن وصفة"><span data-icon="search"></span></button>
+        <a class="icon-btn" href="favorites.html" aria-label="وصفاتي المفضّلة" title="المفضّلة"><span data-icon="heart"></span><span class="count-badge" data-fav-count data-count="0"></span></a>
+        <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-label="فتح القائمة" aria-controls="mobile-nav" aria-expanded="false"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+
+  <!-- ===== ترويسة الصفحة ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="مسار التنقل">
+          <a href="index.html">الرئيسية</a><span data-icon="arrow-left"></span>
+          <span aria-current="page">تواصل معنا</span>
+        </nav>
+        <span class="eyebrow eyebrow--light">المائدة تجمعنا</span>
+        <h1>على <em>المائدة</em>… نتشاطر</h1>
+        <p>سؤال في وصفة؟ ملاحظة تجعل الموقع أحلى؟ أم وصفة عائلية تنتظر من يحكيها؟ اكتبي لنا، فكل رسالة تصلنا هي ضيفٌ كريم عندنا.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== نموذج الرسالة ===== -->
+  <section class="section" id="message" aria-labelledby="msg-title">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="form-card" data-reveal>
+          <h2 id="msg-title">أرسلي لنا رسالة</h2>
+          <p>املئي الحقول التالية وسنعود إليك في أقرب وقت. الحقول المعلّمة بـ <span style="color:var(--terracotta)">*</span> ضرورية.</p>
+          <div class="form-success" id="form-success" role="status" hidden>
+            <span data-icon="check-circle"></span>
+            <span>شكراً <strong data-success-name>لك</strong>! وصلتنا رسالتك وحُفظت على هذا الجهاز. سنعود إليك على بريدك الإلكتروني في أقرب فرصة — إن شاء الله.</span>
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="cf-name">الاسم <span aria-hidden="true">*</span></label>
+                <input type="text" id="cf-name" name="name" autocomplete="name" placeholder="مثال: نور الهدى" required aria-describedby="err-name">
+                <span class="form-field__error" id="err-name" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label for="cf-email">البريد الإلكتروني <span aria-hidden="true">*</span></label>
+                <input type="email" id="cf-email" name="email" autocomplete="email" dir="ltr" inputmode="email" placeholder="name@example.com" required aria-describedby="err-email">
+                <span class="form-field__error" id="err-email" role="alert"></span>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="cf-subject">موضوع الرسالة <span aria-hidden="true">*</span></label>
+                <select id="cf-subject" name="subject" required aria-describedby="err-subject">
+                  <option value="">اختاري موضوعاً…</option>
+                  <option value="suggestion">اقتراح وصفة جديدة</option>
+                  <option value="question">سؤال حول وصفة</option>
+                  <option value="correction">تصحيح أو ملاحظة</option>
+                  <option value="hello">تحية وسلام</option>
+                  <option value="partnership">تعاون وشراكة</option>
+                </select>
+                <span class="form-field__error" id="err-subject" role="alert"></span>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="cf-message">رسالتك <span aria-hidden="true">*</span></label>
+                <textarea id="cf-message" name="message" rows="6" maxlength="500" placeholder="اكتبي لنا براحتك…" required aria-describedby="err-message msg-counter"></textarea>
+                <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+                  <span class="form-field__error" id="err-message" role="alert"></span>
+                  <span class="form-field__error" id="msg-counter" style="color:var(--muted)">0 / 500 حرف</span>
+                </div>
+              </div>
+            </div>
+            <div class="form-foot">
+              <small>نموذج تجريبي: لا تُرسَل الرسالة إلى خادم، بل تُحفظ في متصفحك للتجربة فقط. <span id="saved-count" style="color:var(--green-700);font-weight:700"></span></small>
+              <button type="submit" class="btn btn--primary btn--lg"><span data-icon="send"></span> أرسلي الرسالة</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-aside" aria-label="معلومات التواصل">
+          <div class="contact-card" data-reveal data-delay="1">
+            <h3>قنوات التواصل</h3>
+            <p>نحتفظ بالمطبخ كما نحتفظ بالرسائل: ببطء واهتمام. اختاري القناة الأقرب لك.</p>
+            <div class="contact-lines">
+              <div class="contact-line"><span data-icon="mail"></span><span>البريد: <a href="mailto:hello@dhawq-eldzair.example" dir="ltr">hello@dhawq-eldzair.example</a> <small>(عنوان تجريبي)</small></span></div>
+              <div class="contact-line"><span data-icon="pin"></span><span>من الجزائر العاصمة… إلى كل بيت جزائري وعربي.</span></div>
+              <div class="contact-line"><span data-icon="clock"></span><span>نرد عادة خلال 48 ساعة، عدا أيام العطل.</span></div>
+            </div>
+          </div>
+          <div class="share-steps" data-reveal data-delay="2">
+            <h3>كيف تشاركينا وصفة عائلتك؟</h3>
+            <ol>
+              <li><strong>اكتبي الرسالة:</strong> اسم الطبق ومنطقته ولمسة العائلة الخاصة.</li>
+              <li><strong>اذكري المكوّنات:</strong> الأساسية، وكميات التقريب إن أمكن.</li>
+              <li><strong>الخطوات باختصار:</strong> النقاط التي لا يجب أن تفوت.</li>
+              <li><strong>أرسليها:</strong> عبر النموذج أو نموذج «شاركينا طبقك» في الأسفل.</li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== شاركينا طبقك ===== -->
+  <section class="section section--pattern" id="share" aria-labelledby="share-title">
+    <div class="container container--medium">
+      <div class="section-head">
+        <div class="section-head__text">
+          <span class="eyebrow">وصفة العائلة… تستحق أن تُحكى</span>
+          <h2 class="section-title" id="share-title">شاركينا <em>طبقك</em></h2>
+        </div>
+        <p class="section-head__aside">كل بيت جزائري يحفظ وصفة لا توجد في كتاب. سجّلي اسم طبقك ولمسة عائلتك هنا، لتلهم غيرك من زوّار المائدة.</p>
+      </div>
+      <div class="form-card">
+        <div class="form-success" id="share-recipe-success" role="status" hidden>
+          <span data-icon="check-circle"></span>
+          <span>وصلتنا وصفة <strong data-share-dish>طبقك</strong>! حُفظت في هذا الجهاز وسنعتزّ بها. شكراً لأنك أضفت نكهة إلى المائدة.</span>
+        </div>
+        <form id="share-recipe-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="sr-dish">اسم الطبق <span aria-hidden="true">*</span></label>
+              <input type="text" id="sr-dish" name="dish" placeholder="مثال: شخشوخة جدّتي" required>
+            </div>
+            <div class="form-field">
+              <label for="sr-who">اسمك (اختياري)</label>
+              <input type="text" id="sr-who" name="who" autocomplete="name" placeholder="مثال: أمينة من باتنة">
+            </div>
+            <div class="form-field form-field--full">
+              <label for="sr-note">لمسة العائلة… أو أهم المكوّنات والخطوات</label>
+              <textarea id="sr-note" name="note" rows="4" maxlength="400" placeholder="ما الذي يجعل طبقكم مختلفاً؟ رشة سرّية، طريقة طي العجين، أو حكاية تُروى حوله…"></textarea>
+            </div>
+          </div>
+          <div class="form-foot">
+            <small>نموذج تجريبي: تُحفظ المشاركات في متصفحك فقط ولا تُنشر على الموقع.</small>
+            <button type="submit" class="btn btn--green btn--lg"><span data-icon="utensils"></span> أضيفي طبقك إلى المائدة</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== الأسئلة الشائعة ===== -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" style="justify-content:center;text-align:center">
+        <div class="section-head__text">
+          <span class="eyebrow eyebrow--center">قبل أن تسألي</span>
+          <h2 class="section-title" id="faq-title">أسئلة <em>تتردّد</em> كثيراً</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        
+        <details class="faq-item" open>
+          <summary>هل وصفات الموقع صعبة على المبتدئين؟</summary>
+          <div class="faq-item__body"><p>إطلاقاً. قسم كبير من الوصفات مصنّف «سهل» مثل شربة الفريك، شاي الصحراء، والغريبية. أما الوصفات المتوسطة والصعبة (كسكسي، بقلاوة، قريوش) فشرحناها خطوة بخطوة مع أسرار النجاح، ويمكنك دائماً البدء بالأساسيات ثم التدرّج.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>أين أجد الفريك أو رأس الحانوت خارج الجزائر؟</summary>
+          <div class="faq-item__body"><p>تجدينها غالباً في محلات المنتجات المغاربية أو الشرق أوسطية، وفي المتاجر الآسيوية (الفريك يشبه الجريش)، أو عبر الطلب أونلاين. وإن تعذّر ذلك، ففي صفحة «خزانة المطبخ» جدول بدائل ذكية لكل مكوّن.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>هل الوصفات منقولة حرفياً من مرجع واحد؟</summary>
+          <div class="faq-item__body"><p>لا. الوصفات هنا تحريرية، كُتبت انطلاقاً من التقاليد العائلية الجزائرية المتواترة، مع مراعاة الاختلاف بين الولايات. لكل بيت لمسته، ونحن نشجّعك على تكييفها حسب ذوقك ومكوّنات مطبخك.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>هل تُحفظ رسائلي ومفضّلاتي في مكان آمن؟</summary>
+          <div class="faq-item__body"><p>هذا الموقع تجريبي وتعليمي بالكامل: لا يوجد خادم يستقبل بياناتك. المفضّلات، تقدّم الوصفات، الرسائل والاشتراك كلها تُخزَّن في التخزين المحلي لمتصفحك (localStorage) فقط، ويمكنك مسحها بحذف بيانات الموقع من إعدادات المتصفح.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>كيف أقترح إضافة وصفة عائلية؟</summary>
+          <div class="faq-item__body"><p>استعملي نموذج «شاركينا طبقك» في هذه الصفحة، أو أرسلي رسالة بموضوع «اقتراح وصفة» مع ذكر اسم الطبق ومنطقته وأهم مكوّناته. وإذا كانت الوصفة تخصّ طبقاً معروضاً في الموقع، اختاري «اقتراح وصفة» من القائمة.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>هل يمكنني استخدام صور الموقع؟</summary>
+          <div class="faq-item__body"><p>الصور مصدرها ويكيميديا كومنز ومعظمها برخصة المشاع الإبداعي (CC BY-SA) أو CC0. يمكنك إعادة استخدامها وفق شروط كل رخصة، مع الرجوع إلى صفحة «الاعتمادات» لمعرفة المؤلف والمصدر والرخصة.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ذوق الدزاير — الصفحة الرئيسية">
+          <span class="brand__mark" data-brand-mark></span>
+          <span class="brand__text"><span class="brand__name">ذوق الدزاير</span><span class="brand__tag">DHAWQ ED-DZAIR · المطبخ الجزائري</span></span>
+        </a>
+          <p class="footer-about">منصة عربية تحتفل بالمطبخ الجزائري: وصفات بيتية مجرّبة، وحكايات من الولايات، ودليل مختصر لخزانة المطبخ. من البحر إلى الصحراء… نكهة تحكي الجزائر.</p>
+          <div class="footer-badges"><span>15 وصفة أصيلة</span><span>6 مناطق بنكهاتها</span><span>صور برخصة المشاع الإبداعي</span></div>
+        </div>
+        <div class="footer-col">
+          <h3>تصفّح الموقع</h3>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="recipes.html">كل الوصفات</a></li>
+            <li><a href="regions.html">ولايات ونكهات</a></li>
+            <li><a href="favorites.html">وصفاتي المفضّلة</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>اكتشف أكثر</h3>
+          <ul>
+            <li><a href="pantry.html">خزانة المطبخ</a></li>
+            <li><a href="culture.html">حكاية المطبخ</a></li>
+            <li><a href="culture.html#occasions">مواسم المائدة</a></li>
+            <li><a href="credits.html">الاعتمادات والمصادر</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h3>على المائدة</h3>
+          <p>عندك وصفة عائلية تستحق أن تُحكى؟ أو ملاحظة تجعل الموقع أحلى؟ يسعدنا أن نسمع منك.</p>
+          <a class="link-more" href="contact.html"><span data-icon="mail"></span> راسلينا… وشاركينا طبقك</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> ذوق الدزاير — صُنع بحبّ للمطبخ الجزائري. موقع تجريبي تعليمي.</span>
+        <div class="footer-bottom__links">
+          <a href="credits.html">الاعتمادات</a>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="#main">أعلى الصفحة</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/credits.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

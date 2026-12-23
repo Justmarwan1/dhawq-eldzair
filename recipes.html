@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>كل الوصفات — ذوق الدزاير</title>
+  <meta name="description" content="تصفّحي 15 وصفة جزائرية أصيلة: أطباق رئيسية، شوربات، مقبلات ومعجنات، حلويات، ومشروبات. ابحثي حسب الولاية أو الفئة أو الوقت.">
+  <meta name="theme-color" content="#0e3528">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_DZ">
+  <meta property="og:title" content="كل الوصفات — ذوق الدزاير">
+  <meta property="og:description" content="تصفّحي 15 وصفة جزائرية أصيلة: أطباق رئيسية، شوربات، مقبلات ومعجنات، حلويات، ومشروبات. ابحثي حسب الولاية أو الفئة أو الوقت.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e3528'/%3E%3Cpath d='M32 12 52 32 32 52 12 32Z' fill='none' stroke='%23e8ab3d' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23e8ab3d'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/aref-ruqaa-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/tajawal-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="recipes">
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ذوق الدزاير — الصفحة الرئيسية">
+          <span class="brand__mark" data-brand-mark></span>
+          <span class="brand__text"><span class="brand__name">ذوق الدزاير</span><span class="brand__tag">DHAWQ ED-DZAIR · المطبخ الجزائري</span></span>
+        </a>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="recipes.html" aria-current="page">الوصفات</a></li>
+          <li><a href="regions.html">ولايات ونكهات</a></li>
+          <li><a href="pantry.html">خزانة المطبخ</a></li>
+          <li><a href="culture.html">حكاية المطبخ</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="البحث في الوصفات" title="ابحث عن وصفة"><span data-icon="search"></span></button>
+        <a class="icon-btn" href="favorites.html" aria-label="وصفاتي المفضّلة" title="المفضّلة"><span data-icon="heart"></span><span class="count-badge" data-fav-count data-count="0"></span></a>
+        <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-label="فتح القائمة" aria-controls="mobile-nav" aria-expanded="false"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+
+  <!-- ===== ترويسة الصفحة ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="مسار التنقل">
+          <a href="index.html">الرئيسية</a><span data-icon="arrow-left"></span>
+          <span aria-current="page">كل الوصفات</span>
+        </nav>
+        <span class="eyebrow eyebrow--light">دفتر وصفات ذوق الدزاير</span>
+        <h1>وصفات <em>تشتهيها</em> المائدة</h1>
+        <p>من قصعة كسكسي تتوسّطها العائلة، إلى أصابع بوراك مقرمشة وكؤوس شاي تعلوها الرغوة. اختاري الفئة أو الولاية، أو اكتبي ما لديك في الثلاجة… وسنقترح عليك الباقي.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== شريط التصفية ===== -->
+  <section class="section section--tight recipes-section" aria-label="تصفية الوصفات">
+    <div class="container">
+      <div class="recipes-toolbar">
+        <div class="toolbar-row">
+          <div class="search-field">
+            <span data-icon="search"></span>
+            <label class="sr-only" for="recipe-search">ابحثي في الوصفات</label>
+            <input type="search" id="recipe-search" placeholder="ابحثي باسم الطبق، مكوّن، أو ولاية…" autocomplete="off">
+          </div>
+          <div class="select-field">
+            <label class="sr-only" for="recipe-region">تصفية حسب المنطقة</label>
+            <select id="recipe-region"></select>
+          </div>
+          <div class="select-field">
+            <label class="sr-only" for="recipe-sort">ترتيب الوصفات</label>
+            <select id="recipe-sort">
+              <option value="default">الترتيب المقترح</option>
+              <option value="quick">الأسرع تحضيراً</option>
+              <option value="quick-desc">الأطول تحضيراً</option>
+              <option value="az">أبجدياً (أ – ي)</option>
+            </select>
+          </div>
+        </div>
+        <div class="toolbar-row">
+          <div class="pill-group" id="category-pills" role="group" aria-label="تصفية حسب الفئة"></div>
+          <button type="button" class="pill pill--fav" id="fav-toggle" aria-pressed="false"><span data-icon="heart"></span> المفضّلة فقط</button>
+        </div>
+        <div class="toolbar-meta">
+          <p class="results-count" id="results-count" aria-live="polite">جاري تحميل الوصفات…</p>
+          <button type="button" class="clear-filters" id="clear-filters" hidden><span data-icon="close"></span> مسح كل عوامل التصفية</button>
+        </div>
+      </div>
+
+      <div class="recipes-results">
+        <noscript><p>فعّلي جافاسكريبت لتصفية الوصفات، أو زوري <a href="index.html">الصفحة الرئيسية</a>.</p></noscript>
+        <div class="recipe-grid" id="recipes-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== نصيحة صغيرة ===== -->
+  <section class="section section--tight" aria-label="نصيحة">
+    <div class="container">
+      <div class="pantry-note" style="margin-top:0">
+        <span data-icon="bulb"></span>
+        <p><strong>نصيحة المطبخ:</strong> اضغطي على القلب <span style="color:var(--red);display:inline-block;vertical-align:-3px" data-icon="heart"></span> في أي وصفة لتحفظيها في <a href="favorites.html" style="color:var(--green-800);font-weight:700;text-decoration:underline">قائمة المفضّلة</a>، وتعودي إليها وقتما تشتهين الطبخ. تُحفظ القائمة في متصفحك فقط.</p>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ذوق الدزاير — الصفحة الرئيسية">
+          <span class="brand__mark" data-brand-mark></span>
+          <span class="brand__text"><span class="brand__name">ذوق الدزاير</span><span class="brand__tag">DHAWQ ED-DZAIR · المطبخ الجزائري</span></span>
+        </a>
+          <p class="footer-about">منصة عربية تحتفل بالمطبخ الجزائري: وصفات بيتية مجرّبة، وحكايات من الولايات، ودليل مختصر لخزانة المطبخ. من البحر إلى الصحراء… نكهة تحكي الجزائر.</p>
+          <div class="footer-badges"><span>15 وصفة أصيلة</span><span>6 مناطق بنكهاتها</span><span>صور برخصة المشاع الإبداعي</span></div>
+        </div>
+        <div class="footer-col">
+          <h3>تصفّح الموقع</h3>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="recipes.html">كل الوصفات</a></li>
+            <li><a href="regions.html">ولايات ونكهات</a></li>
+            <li><a href="favorites.html">وصفاتي المفضّلة</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>اكتشف أكثر</h3>
+          <ul>
+            <li><a href="pantry.html">خزانة المطبخ</a></li>
+            <li><a href="culture.html">حكاية المطبخ</a></li>
+            <li><a href="culture.html#occasions">مواسم المائدة</a></li>
+            <li><a href="credits.html">الاعتمادات والمصادر</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h3>على المائدة</h3>
+          <p>عندك وصفة عائلية تستحق أن تُحكى؟ أو ملاحظة تجعل الموقع أحلى؟ يسعدنا أن نسمع منك.</p>
+          <a class="link-more" href="contact.html"><span data-icon="mail"></span> راسلينا… وشاركينا طبقك</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> ذوق الدزاير — صُنع بحبّ للمطبخ الجزائري. موقع تجريبي تعليمي.</span>
+        <div class="footer-bottom__links">
+          <a href="credits.html">الاعتمادات</a>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="#main">أعلى الصفحة</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/credits.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ولايات ونكهات — ذوق الدزاير</title>
+  <meta name="description" content="خريطة ذوق الجزائر: العاصمة، وهران، قسنطينة، القبائل، الصحراء، وتلمسان… اكتشفي أطباق كل منطقة ومدنها وموسمها على المائدة.">
+  <meta name="theme-color" content="#0e3528">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_DZ">
+  <meta property="og:title" content="ولايات ونكهات — ذوق الدزاير">
+  <meta property="og:description" content="خريطة ذوق الجزائر: العاصمة، وهران، قسنطينة، القبائل، الصحراء، وتلمسان… اكتشفي أطباق كل منطقة ومدنها وموسمها على المائدة.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e3528'/%3E%3Cpath d='M32 12 52 32 32 52 12 32Z' fill='none' stroke='%23e8ab3d' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23e8ab3d'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/aref-ruqaa-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/tajawal-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="regions">
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ذوق الدزاير — الصفحة الرئيسية">
+          <span class="brand__mark" data-brand-mark></span>
+          <span class="brand__text"><span class="brand__name">ذوق الدزاير</span><span class="brand__tag">DHAWQ ED-DZAIR · المطبخ الجزائري</span></span>
+        </a>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="recipes.html">الوصفات</a></li>
+          <li><a href="regions.html" aria-current="page">ولايات ونكهات</a></li>
+          <li><a href="pantry.html">خزانة المطبخ</a></li>
+          <li><a href="culture.html">حكاية المطبخ</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-search-open aria-label="البحث في الوصفات" title="ابحث عن وصفة"><span data-icon="search"></span></button>
+        <a class="icon-btn" href="favorites.html" aria-label="وصفاتي المفضّلة" title="المفضّلة"><span data-icon="heart"></span><span class="count-badge" data-fav-count data-count="0"></span></a>
+        <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-label="فتح القائمة" aria-controls="mobile-nav" aria-expanded="false"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+
+  <!-- ===== ترويسة الصفحة ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="مسار التنقل">
+          <a href="index.html">الرئيسية</a><span data-icon="arrow-left"></span>
+          <span aria-current="page">ولايات ونكهات</span>
+        </nav>
+        <span class="eyebrow eyebrow--light">خريطة الذوق الجزائري</span>
+        <h1>ولايات <em>ونكهات</em>… لكل أرض حكايتها</h1>
+        <p>الجزائر ليست ولاية واحدة على المائدة. هنا ستّ محطّات تختصر رحلة طويلة من الشمال إلى الجنوب: لكل محطة طبقٌ يحكيها، وتوابلُ تعرّفها، وأسواقٌ تفوح منها الحكايات.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== المستكشف ===== -->
+  <section class="section section--tight" aria-labelledby="explorer-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <span class="eyebrow">تنقّلي بين الولايات</span>
+          <h2 class="section-title" id="explorer-title">أين تجلسين <em>اليوم</em>؟</h2>
+        </div>
+        <p class="section-head__aside">اختاري منطقة من القائمة، استعملِي السهمين يميناً ويساراً للتنقّل بين الولايات. ستتغيّر الصورة والأطباق والأجواء مع كل نقرة.</p>
+      </div>
+      <div id="regions-explorer"></div>
+      <noscript><p>فعّلي جافاسكريبت لاستخدام مستكشف الولايات، أو تصفّحي الوصفات مباشرة من <a href="recipes.html">هنا</a>.</p></noscript>
+    </div>
+  </section>
+
+  <!-- ===== المواسم والمناسبات ===== -->
+  <section class="section section--cream2" id="seasons" aria-labelledby="seasons-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <span class="eyebrow">المائدة لها تقويمها</span>
+          <h2 class="section-title" id="seasons-title">مواسم <em>تُفتح</em> بها الصواني</h2>
+        </div>
+        <p class="section-head__aside">في الجزائر، لا تُطبخ الحلويات في أي يوم. للمائدة مواسمها ومناسباتها، ولكل مناسبة طبقٌ لا تكتمل بدونها.</p>
+      </div>
+      <div class="seasons-grid">
+        <article class="season-card" data-num="٠١" data-reveal>
+          <span class="season-card__icon" data-icon="sun"></span>
+          <h3>ينّاير</h3>
+          <p>رأس السنة الأمازيغية في 12 جانفي: تُفتتح السنة على مائدة دافئة من الكسكسي والبركوكس والتمر واللوز، مع دعاء بالخير والبركة.</p>
+          <div class="season-card__dishes"><span class="chip chip--gold">كسكسي</span><span class="chip chip--gold">بركوكس</span><span class="chip">تمر</span></div>
+        </article>
+        <article class="season-card" data-num="٠٢" data-reveal data-delay="1">
+          <span class="season-card__icon" data-icon="moon"></span>
+          <h3>رمضان</h3>
+          <p>مائدة الإفطار تتغيّر كل ليلة: شربة فريك، بوراك، ومحاجب، وبعد التراويح حلويات العسل كالقريوش والمقروط.</p>
+          <div class="season-card__dishes"><span class="chip chip--gold">شربة فريك</span><span class="chip chip--gold">بوراك</span><span class="chip">قريوش</span><span class="chip">مقروط</span></div>
+        </article>
+        <article class="season-card" data-num="٠٣" data-reveal data-delay="2">
+          <span class="season-card__icon" data-icon="sparkle"></span>
+          <h3>الأعياد</h3>
+          <p>عيد الفطر يُفتتح بالمقروط والبّقلاوة والغريبية مع القهوة، وفي عيد الأضحى يعود اللحم إلى صدارة المائدة مع الكسكسي والشواء.</p>
+          <div class="season-card__dishes"><span class="chip chip--gold">مقروط</span><span class="chip chip--gold">بقلاوة</span><span class="chip">غريبية</span></div>
+        </article>
+        <article class="season-card" data-num="٠٤" data-reveal data-delay="3">
+          <span class="season-card__icon" data-icon="heart"></span>
+          <h3>الأعراس</h3>
+          <p>على صينية العرس الجزائري: لحم لحلو بالبرقوق واللوز، رشتة بيضاء، بقلاوة، وصواني حلويات لا تنتهي إلا… حين يشبع الضيوف.</p>
+          <div class="season-card__dishes"><span class="chip chip--gold">لحم لحلو</span><span class="chip chip--gold">رشتة</span><span class="chip">بقلاوة</span></div>
+        </article>
+      </div>
+
+      <div class="region-cta">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2>بعد الجولة… حان وقت <span style="color:var(--terracotta)">الطبخ</span></h2>
+            <p>اختاري طبقاً من كل ولاية وجرّبيه في مطبخك. وإذا كانت لعائلتك وصفة لا تظهر في الموقع، يسعدنا أن تشاركينا إياها.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--green btn--lg" href="recipes.html"><span data-icon="utensils"></span> تصفّحي الوصفات</a>
+            <a class="btn btn--outline-green btn--lg" href="contact.html#share"><span data-icon="send"></span> أرسلي وصفتك العائلية</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-label="حكاية المطبخ">
+    <div class="container">
+      <div class="pantry-note" style="margin-top:0">
+        <span data-icon="book"></span>
+        <p><strong>لماذا يحمل الكسكسي اسم كل الجزائر؟</strong> في 2020 سُجّلت المعارف والممارسات المرتبطة بالكسكسي في القائمة التمثيلية للتراث الثقافي غير المادي للبشرية، بملف مشترك بين الجزائر والمغرب وتونس وموريتانيا. اقرئي الحكاية كاملة في <a href="culture.html" style="color:var(--green-800);font-weight:700;text-decoration:underline">حكاية المطبخ</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ذوق الدزاير — الصفحة الرئيسية">
+          <span class="brand__mark" data-brand-mark></span>
+          <span class="brand__text"><span class="brand__name">ذوق الدزاير</span><span class="brand__tag">DHAWQ ED-DZAIR · المطبخ الجزائري</span></span>
+        </a>
+          <p class="footer-about">منصة عربية تحتفل بالمطبخ الجزائري: وصفات بيتية مجرّبة، وحكايات من الولايات، ودليل مختصر لخزانة المطبخ. من البحر إلى الصحراء… نكهة تحكي الجزائر.</p>
+          <div class="footer-badges"><span>15 وصفة أصيلة</span><span>6 مناطق بنكهاتها</span><span>صور برخصة المشاع الإبداعي</span></div>
+        </div>
+        <div class="footer-col">
+          <h3>تصفّح الموقع</h3>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="recipes.html">كل الوصفات</a></li>
+            <li><a href="regions.html">ولايات ونكهات</a></li>
+            <li><a href="favorites.html">وصفاتي المفضّلة</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>اكتشف أكثر</h3>
+          <ul>
+            <li><a href="pantry.html">خزانة المطبخ</a></li>
+            <li><a href="culture.html">حكاية المطبخ</a></li>
+            <li><a href="culture.html#occasions">مواسم المائدة</a></li>
+            <li><a href="credits.html">الاعتمادات والمصادر</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h3>على المائدة</h3>
+          <p>عندك وصفة عائلية تستحق أن تُحكى؟ أو ملاحظة تجعل الموقع أحلى؟ يسعدنا أن نسمع منك.</p>
+          <a class="link-more" href="contact.html"><span data-icon="mail"></span> راسلينا… وشاركينا طبقك</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> ذوق الدزاير — صُنع بحبّ للمطبخ الجزائري. موقع تجريبي تعليمي.</span>
+        <div class="footer-bottom__links">
+          <a href="credits.html">الاعتمادات</a>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="#main">أعلى الصفحة</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/credits.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
