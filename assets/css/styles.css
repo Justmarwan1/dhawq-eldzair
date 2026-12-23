@@ -855,6 +855,28 @@ fieldset { border: 0; margin: 0; padding: 0; }
 .notfound p { color: var(--muted); max-width: 46ch; margin: 0 auto 1.6rem; line-height: 1.95; }
 .notfound__actions { display: flex; gap: .7rem; justify-content: center; flex-wrap: wrap; }
 
+/* ---------- الصفحات القانونية (من نحن، الخصوصية، الشروط) ---------- */
+.legal-body { background: var(--white); border: 1px solid rgba(226, 213, 192, .85); border-radius: var(--radius-lg); padding: clamp(1.3rem, 3.6vw, 3rem); box-shadow: var(--shadow-sm); }
+.legal-body > p { color: #4f4b41; line-height: 2.05; font-size: 1rem; margin-bottom: .9rem; }
+.legal-body > p strong { color: var(--green-900); }
+.legal-body h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 2.7vw, 2.1rem); line-height: 1.6; color: var(--green-900); margin: 2.1rem 0 .7rem; }
+.legal-body h2:first-of-type { margin-top: 0; }
+.legal-body ul { list-style: disc; padding-inline-start: 1.25rem; margin: .2rem 0 1.1rem; display: grid; gap: .4rem; }
+.legal-body li { color: #4f4b41; line-height: 2; font-size: .98rem; }
+.legal-body li::marker { color: var(--terracotta); }
+.legal-body a:not(.btn) { color: var(--green-700); font-weight: 700; text-decoration: underline; text-decoration-color: rgba(29, 90, 70, .35); text-underline-offset: 3px; transition: color .2s; }
+.legal-body a:not(.btn):hover { color: var(--terracotta); text-decoration-color: currentColor; }
+.legal-body code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .82em; background: var(--cream-2); border: 1px solid var(--line); border-radius: 6px; padding: .08em .4em; color: var(--green-800); direction: ltr; unicode-bidi: embed; }
+.legal-meta { display: inline-flex; align-items: center; gap: .45rem; background: var(--cream); border: 1px solid var(--line); border-radius: 999px; padding: .28rem .85rem; font-size: .8rem !important; color: var(--muted) !important; margin-bottom: 1.5rem !important; line-height: 1.7 !important; }
+.legal-meta .icon { width: 15px; height: 15px; color: var(--terracotta); }
+.legal-toc { background: var(--cream); border: 1px solid var(--line); border-radius: 18px; padding: .9rem 1.15rem; margin-bottom: 1.8rem; display: flex; flex-wrap: wrap; gap: .4rem .9rem; align-items: center; }
+.legal-toc strong { color: var(--green-900); font-size: .88rem; }
+.legal-toc a { font-size: .84rem; color: var(--green-700); font-weight: 700; border-bottom: 1px dashed rgba(21, 70, 54, .35); }
+.legal-toc a:hover { color: var(--terracotta); border-color: currentColor; }
+.legal-body .pantry-note { margin-top: 1.7rem; }
+.legal-body .pantry-note p { line-height: 1.95; }
+.legal-actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem; }
+
 /* ---------- الاستجابة للشاشات ---------- */
 @media (max-width: 1120px) {
   .main-nav a { padding: .45rem .65rem; font-size: .92rem; }
